@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Models / datasets lourds
+*.h5
+*.pt
+*.pth
+*.keras
